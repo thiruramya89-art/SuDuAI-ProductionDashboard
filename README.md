@@ -81,7 +81,7 @@ SuDuAI-ProductionDashboard/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/thiruramya89-art/SuDuAI-ProductionDashboard.git
 cd SuDuAI-ProductionDashboard
 ```
 
